@@ -3,6 +3,8 @@
 body{font-family:'Segoe UI',Arial,sans-serif;background:#f4f4f4;color:#333;line-height:1.6;min-height:100vh;display:flex;flex-direction:column;}
 header{background:#005f9e;color:#fff;padding:1rem;}
 header h1{font-size:1.8rem;margin-bottom:.5rem;}
+.banner{width:100%;height:auto;margin-bottom:1em;}
+
 nav a{color:#fff;margin-right:1rem;text-decoration:none;font-weight:600;}
 nav a:hover{text-decoration:underline;}
 main{flex:1;padding:2rem;}
